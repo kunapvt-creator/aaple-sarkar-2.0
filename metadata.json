@@ -1,0 +1,6 @@
+{
+  "name": "Aaple Sarkar 2.0",
+  "description": "Next-Gen Citizen-First Digital Public Service Platform by Government of Maharashtra with intuitive service discovery, smart tracking, accessibility, and Marathi/English dual support.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
